@@ -2,6 +2,8 @@
 
 Stutter is a programming language founded on the principle that anything important is worth saying twice, and anything unimportant is not worth saying at all.  Stutter acts on repetition and quietly ignores individuality.  Stutter mixes well with random data.
 
+Some fixes were made after the contest, see updated version here: https://github.com/uguu-org/stutter
+
 ## Examples
 
 A simple "hello world" program looks like this:
